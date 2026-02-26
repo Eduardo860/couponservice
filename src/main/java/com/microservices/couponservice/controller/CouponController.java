@@ -10,7 +10,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/coupons")
+@RequestMapping("/coupons-api")
 public class CouponController {
 
     private Map<Long, Coupon> coupons = new HashMap<>();
